@@ -1,0 +1,847 @@
+,Airline,Flight Number,Departure City,Departure Time,Arrival City,Arrival Time,Duration,Stops,Fare Type,Fare Price,Cancellation Policy,Date Change Policy,Seat Selection,Checked Baggage,Hand Baggage,Meal,Scraped At,Duration_Minutes,Checked Baggage (Kg),Hand Baggage (Kg)
+0,IndiGo,6E-2256,Hyderabad(HYD),21:30,New Delhi(DEL),23:50,2h 20m,Non Stop,Saver,6959,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:33.606565,140,15,7
+1,IndiGo,6E-2256,Hyderabad(HYD),21:30,New Delhi(DEL),23:50,2h 20m,Non Stop,Flexi,7484,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:33.896703,140,15,7
+2,IndiGo,6E-2256,Hyderabad(HYD),21:30,New Delhi(DEL),23:50,2h 20m,Non Stop,Super 6E,8534,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:34.187531,140,20,7
+4,IndiGo,6E-240,Hyderabad(HYD),10:30,New Delhi(DEL),13:00,2h 30m,Non Stop,Saver,7484,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:36.190574,150,15,7
+5,IndiGo,6E-240,Hyderabad(HYD),10:30,New Delhi(DEL),13:00,2h 30m,Non Stop,Flexi,8009,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:36.442609,150,15,7
+6,IndiGo,6E-240,Hyderabad(HYD),10:30,New Delhi(DEL),13:00,2h 30m,Non Stop,Super 6E,9059,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:36.719715,150,20,7
+8,IndiGo,6E-5233,Hyderabad(HYD),11:55,New Delhi(DEL),14:20,2h 25m,Non Stop,Saver,7484,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:38.594769,145,15,7
+9,IndiGo,6E-5233,Hyderabad(HYD),11:55,New Delhi(DEL),14:20,2h 25m,Non Stop,Flexi,8009,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:38.866850,145,15,7
+10,IndiGo,6E-5233,Hyderabad(HYD),11:55,New Delhi(DEL),14:20,2h 25m,Non Stop,Super 6E,9059,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:39.131242,145,20,7
+12,IndiGo,6E-849,Hyderabad(HYD),15:15,New Delhi(DEL),17:50,2h 35m,Non Stop,Saver,7484,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:40.864428,155,15,7
+13,IndiGo,6E-849,Hyderabad(HYD),15:15,New Delhi(DEL),17:50,2h 35m,Non Stop,Flexi,8009,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:41.164380,155,15,7
+14,IndiGo,6E-849,Hyderabad(HYD),15:15,New Delhi(DEL),17:50,2h 35m,Non Stop,Super 6E,9059,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:41.440911,155,20,7
+16,IndiGo,6E-6010,Hyderabad(HYD),04:45,New Delhi(DEL),07:00,2h 15m,Non Stop,Saver,8009,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:43.290535,135,15,7
+17,IndiGo,6E-6010,Hyderabad(HYD),04:45,New Delhi(DEL),07:00,2h 15m,Non Stop,Flexi,8534,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:43.558573,135,15,7
+18,IndiGo,6E-6010,Hyderabad(HYD),04:45,New Delhi(DEL),07:00,2h 15m,Non Stop,Super 6E,9584,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:43.905842,135,20,7
+20,IndiGo,6E-6043,Hyderabad(HYD),13:45,New Delhi(DEL),16:05,2h 20m,Non Stop,Saver,8009,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:45.634044,140,15,7
+21,IndiGo,6E-6043,Hyderabad(HYD),13:45,New Delhi(DEL),16:05,2h 20m,Non Stop,Flexi,8534,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:45.891657,140,15,7
+22,IndiGo,6E-6043,Hyderabad(HYD),13:45,New Delhi(DEL),16:05,2h 20m,Non Stop,Super 6E,9584,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:46.142982,140,20,7
+24,IndiGo,6E-2317,Hyderabad(HYD),18:30,New Delhi(DEL),20:45,2h 15m,Non Stop,Saver,8009,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:47.899986,135,15,7
+25,IndiGo,6E-2317,Hyderabad(HYD),18:30,New Delhi(DEL),20:45,2h 15m,Non Stop,Flexi,8534,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:48.163605,135,15,7
+26,IndiGo,6E-2317,Hyderabad(HYD),18:30,New Delhi(DEL),20:45,2h 15m,Non Stop,Super 6E,9584,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:48.421569,135,20,7
+28,Akasa Air,QP-1407,Hyderabad(HYD),17:40,New Delhi(DEL),20:00,2h 20m,Non Stop,Saver,8034,Yes,Yes,Standard: Chargeable,15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:50.162425,140,15,7
+29,Akasa Air,QP-1407,Hyderabad(HYD),17:40,New Delhi(DEL),20:00,2h 20m,Non Stop,Flexi,8996,Yes,Yes,Standard: Free,15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:50.452371,140,15,7
+32,Akasa Air,QP-1405,Hyderabad(HYD),06:00,New Delhi(DEL),08:15,2h 15m,Non Stop,Saver,8591,Yes,Yes,Standard: Chargeable,15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:52.257564,135,15,7
+33,Akasa Air,QP-1405,Hyderabad(HYD),06:00,New Delhi(DEL),08:15,2h 15m,Non Stop,Flexi,9296,Yes,Yes,Standard: Free,15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:52.539038,135,15,7
+36,IndiGo,6E-424,Hyderabad(HYD),06:00,New Delhi(DEL),08:20,2h 20m,Non Stop,Saver,8639,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:54.383393,140,15,7
+37,IndiGo,6E-424,Hyderabad(HYD),06:00,New Delhi(DEL),08:20,2h 20m,Non Stop,Flexi,9164,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:54.703357,140,15,7
+38,IndiGo,6E-424,Hyderabad(HYD),06:00,New Delhi(DEL),08:20,2h 20m,Non Stop,Super 6E,10214,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:54.999705,140,20,7
+40,IndiGo,6E-2051,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Saver,8639,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:56.741963,140,15,7
+41,IndiGo,6E-2051,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Flexi,9164,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:57.006319,140,15,7
+42,IndiGo,6E-2051,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Super 6E,10214,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:57.266318,140,20,7
+44,IndiGo,6E-962,Hyderabad(HYD),17:00,New Delhi(DEL),19:20,2h 20m,Non Stop,Saver,8639,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:06:59.023511,140,15,7
+45,IndiGo,6E-962,Hyderabad(HYD),17:00,New Delhi(DEL),19:20,2h 20m,Non Stop,Flexi,9164,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:06:59.271152,140,15,7
+46,IndiGo,6E-962,Hyderabad(HYD),17:00,New Delhi(DEL),19:20,2h 20m,Non Stop,Super 6E,10214,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:06:59.524351,140,20,7
+48,Air India,AI-2870,Hyderabad(HYD),21:25,New Delhi(DEL),23:45,2h 20m,Non Stop,Value,8794,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:01.215737,140,15,7
+49,Air India,AI-2870,Hyderabad(HYD),21:25,New Delhi(DEL),23:45,2h 20m,Non Stop,Classic,9320,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:01.470882,140,20,7
+50,Air India,AI-2870,Hyderabad(HYD),21:25,New Delhi(DEL),23:45,2h 20m,Non Stop,Flexi,10367,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:01.738456,140,25,7
+52,Air India,AI-1880,Hyderabad(HYD),22:30,New Delhi(DEL),01:00,2h 30m,Non Stop,Value,8794,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:03.431585,150,15,7
+53,Air India,AI-1880,Hyderabad(HYD),22:30,New Delhi(DEL),01:00,2h 30m,Non Stop,Classic,9320,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:03.677095,150,20,7
+54,Air India,AI-1880,Hyderabad(HYD),22:30,New Delhi(DEL),01:00,2h 30m,Non Stop,Flexi,10367,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:03.987694,150,25,7
+56,Air India,AI-2860,Hyderabad(HYD),07:20,New Delhi(DEL),09:45,2h 25m,Non Stop,Value,8942,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:05.735139,145,15,7
+57,Air India,AI-2860,Hyderabad(HYD),07:20,New Delhi(DEL),09:45,2h 25m,Non Stop,Classic,9479,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:06.069064,145,20,7
+58,Air India,AI-2860,Hyderabad(HYD),07:20,New Delhi(DEL),09:45,2h 25m,Non Stop,Flexi,10547,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:06.387107,145,25,7
+60,Air India,AI-2880,Hyderabad(HYD),18:35,New Delhi(DEL),20:55,2h 20m,Non Stop,Value,8942,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:08.085588,140,15,7
+61,Air India,AI-2880,Hyderabad(HYD),18:35,New Delhi(DEL),20:55,2h 20m,Non Stop,Classic,9479,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:08.350890,140,20,7
+62,Air India,AI-2880,Hyderabad(HYD),18:35,New Delhi(DEL),20:55,2h 20m,Non Stop,Flexi,10547,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:08.636645,140,25,7
+64,Air India,AI-1866,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Value,9593,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:10.319429,140,15,7
+65,Air India,AI-1866,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Classic,10120,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:10.601938,140,20,7
+66,Air India,AI-1866,Hyderabad(HYD),09:00,New Delhi(DEL),11:20,2h 20m,Non Stop,Flexi,11167,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:10.888489,140,25,7
+68,IndiGo,6E-6621,Hyderabad(HYD),07:45,New Delhi(DEL),10:00,2h 15m,Non Stop,Saver,10004,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:12.600108,135,15,7
+69,IndiGo,6E-6621,Hyderabad(HYD),07:45,New Delhi(DEL),10:00,2h 15m,Non Stop,Flexi,10529,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:12.865087,135,15,7
+70,IndiGo,6E-6621,Hyderabad(HYD),07:45,New Delhi(DEL),10:00,2h 15m,Non Stop,Super 6E,11579,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:13.113103,135,20,7
+72,Air India,AI-2543,Hyderabad(HYD),10:10,New Delhi(DEL),12:30,2h 20m,Non Stop,Value,11079,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:14.845731,140,15,7
+73,Air India,AI-2543,Hyderabad(HYD),10:10,New Delhi(DEL),12:30,2h 20m,Non Stop,Classic,11614,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:15.076107,140,20,7
+74,Air India,AI-2543,Hyderabad(HYD),10:10,New Delhi(DEL),12:30,2h 20m,Non Stop,Flexi,12682,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:15.318600,140,25,7
+76,Air India,AI-840,Hyderabad(HYD),20:00,New Delhi(DEL),22:25,2h 25m,Non Stop,Value,12883,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:17.054617,145,15,7
+77,Air India,AI-840,Hyderabad(HYD),20:00,New Delhi(DEL),22:25,2h 25m,Non Stop,Classic,13407,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:17.330035,145,20,7
+78,Air India,AI-840,Hyderabad(HYD),20:00,New Delhi(DEL),22:25,2h 25m,Non Stop,Flexi,14454,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:17.578961,145,25,7
+80,Air India,AI-2776,Hyderabad(HYD),23:50,New Delhi(DEL),02:10,2h 20m,Non Stop,Value,12883,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:19.324401,140,15,7
+81,Air India,AI-2776,Hyderabad(HYD),23:50,New Delhi(DEL),02:10,2h 20m,Non Stop,Classic,13407,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:19.575572,140,20,7
+82,Air India,AI-2776,Hyderabad(HYD),23:50,New Delhi(DEL),02:10,2h 20m,Non Stop,Flexi,14454,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:19.847542,140,25,7
+84,Air India,AI-2890,Hyderabad(HYD),17:30,New Delhi(DEL),19:55,2h 25m,Non Stop,Value,13114,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:21.529999,145,15,7
+85,Air India,AI-2890,Hyderabad(HYD),17:30,New Delhi(DEL),19:55,2h 25m,Non Stop,Classic,13648,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:21.801075,145,20,7
+86,Air India,AI-2890,Hyderabad(HYD),17:30,New Delhi(DEL),19:55,2h 25m,Non Stop,Flexi,14716,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:22.094565,145,25,7
+88,Air India,AI-1806,Hyderabad(HYD),05:30,New Delhi(DEL),07:45,2h 15m,Non Stop,Value,16350,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:23.773821,135,15,7
+89,Air India,AI-1806,Hyderabad(HYD),05:30,New Delhi(DEL),07:45,2h 15m,Non Stop,Classic,16875,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:24.021596,135,20,7
+90,Air India,AI-1806,Hyderabad(HYD),05:30,New Delhi(DEL),07:45,2h 15m,Non Stop,Flexi,17921,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:24.286555,135,25,7
+92,Air India,AI-2466,Hyderabad(HYD),08:05,New Delhi(DEL),10:25,2h 20m,Non Stop,Value,16649,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:26.013796,140,15,7
+93,Air India,AI-2466,Hyderabad(HYD),08:05,New Delhi(DEL),10:25,2h 20m,Non Stop,Classic,17184,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:26.283029,140,20,7
+94,Air India,AI-2466,Hyderabad(HYD),08:05,New Delhi(DEL),10:25,2h 20m,Non Stop,Flexi,18251,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:26.582645,140,25,7
+96,Air India,AI-2559,Hyderabad(HYD),06:30,New Delhi(DEL),08:45,2h 15m,Non Stop,Value,20644,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:28.350536,135,15,7
+97,Air India,AI-2559,Hyderabad(HYD),06:30,New Delhi(DEL),08:45,2h 15m,Non Stop,Classic,21171,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:28.617049,135,20,7
+98,Air India,AI-2559,Hyderabad(HYD),06:30,New Delhi(DEL),08:45,2h 15m,Non Stop,Flexi,22216,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:28.888472,135,25,7
+100,Air India,AI-2541,Hyderabad(HYD),15:35,New Delhi(DEL),18:00,2h 25m,Non Stop,Value,20644,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:07:30.592887,145,15,7
+101,Air India,AI-2541,Hyderabad(HYD),15:35,New Delhi(DEL),18:00,2h 25m,Non Stop,Classic,21171,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:07:30.843404,145,20,7
+102,Air India,AI-2541,Hyderabad(HYD),15:35,New Delhi(DEL),18:00,2h 25m,Non Stop,Flexi,22216,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:07:31.105369,145,25,7
+104,IndiGo,6E-621/6E-6577,Hyderabad(HYD),18:30,New Delhi(DEL),23:35,5h 05m,Non Stop,Saver,6426,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:32.856875,305,15,7
+105,IndiGo,6E-621/6E-6577,Hyderabad(HYD),18:30,New Delhi(DEL),23:35,5h 05m,Non Stop,Flexi,6935,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:33.130628,305,15,7
+106,IndiGo,6E-621/6E-6577,Hyderabad(HYD),18:30,New Delhi(DEL),23:35,5h 05m,Non Stop,Super 6E,9576,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:33.400969,305,20,7
+108,IndiGo,6E-254/6E-456,Hyderabad(HYD),23:55,New Delhi(DEL),05:25,5h 30m,Non Stop,Saver,6426,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:35.118309,330,15,7
+109,IndiGo,6E-254/6E-456,Hyderabad(HYD),23:55,New Delhi(DEL),05:25,5h 30m,Non Stop,Flexi,6935,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:35.404676,330,15,7
+110,IndiGo,6E-254/6E-456,Hyderabad(HYD),23:55,New Delhi(DEL),05:25,5h 30m,Non Stop,Super 6E,9576,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:35.702900,330,20,7
+112,IndiGo,6E-6253/6E-6761,Hyderabad(HYD),13:10,New Delhi(DEL),19:05,5h 55m,Non Stop,Saver,6531,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:37.499978,355,15,7
+113,IndiGo,6E-6253/6E-6761,Hyderabad(HYD),13:10,New Delhi(DEL),19:05,5h 55m,Non Stop,Flexi,7040,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:37.770969,355,15,7
+114,IndiGo,6E-6253/6E-6761,Hyderabad(HYD),13:10,New Delhi(DEL),19:05,5h 55m,Non Stop,Super 6E,9681,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:38.018922,355,20,7
+116,IndiGo,6E-6361/6E-175,Hyderabad(HYD),07:55,New Delhi(DEL),13:40,5h 45m,Non Stop,Saver,6932,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:39.760723,345,15,7
+117,IndiGo,6E-6361/6E-175,Hyderabad(HYD),07:55,New Delhi(DEL),13:40,5h 45m,Non Stop,Flexi,7492,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:40.030906,345,15,7
+118,IndiGo,6E-6361/6E-175,Hyderabad(HYD),07:55,New Delhi(DEL),13:40,5h 45m,Non Stop,Super 6E,10082,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:40.364844,345,20,7
+120,IndiGo,6E-905/6E-6449,Hyderabad(HYD),12:35,New Delhi(DEL),17:40,5h 05m,Non Stop,Saver,6932,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:42.083070,305,15,7
+121,IndiGo,6E-905/6E-6449,Hyderabad(HYD),12:35,New Delhi(DEL),17:40,5h 05m,Non Stop,Flexi,7492,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:42.383439,305,15,7
+122,IndiGo,6E-905/6E-6449,Hyderabad(HYD),12:35,New Delhi(DEL),17:40,5h 05m,Non Stop,Super 6E,10082,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:42.674791,305,20,7
+124,IndiGo,6E-409/6E-6680,Hyderabad(HYD),18:40,New Delhi(DEL),23:35,4h 55m,Non Stop,Saver,6932,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:44.353061,295,15,7
+125,IndiGo,6E-409/6E-6680,Hyderabad(HYD),18:40,New Delhi(DEL),23:35,4h 55m,Non Stop,Flexi,7492,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:44.609475,295,15,7
+126,IndiGo,6E-409/6E-6680,Hyderabad(HYD),18:40,New Delhi(DEL),23:35,4h 55m,Non Stop,Super 6E,10082,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:44.850917,295,20,7
+128,Air India Express,IX-2871/IX-1221,Hyderabad(HYD),19:55,New Delhi(DEL),01:05,5h 10m,Non Stop,Value,7380,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:46.565711,310,15,7
+129,Air India Express,IX-2871/IX-1221,Hyderabad(HYD),19:55,New Delhi(DEL),01:05,5h 10m,Non Stop,Classic,8010,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:46.837074,310,15,7
+130,Air India Express,IX-2871/IX-1221,Hyderabad(HYD),19:55,New Delhi(DEL),01:05,5h 10m,Non Stop,Flexi,8850,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:47.090029,310,20,7
+132,IndiGo,6E-6226/6E-5040,Hyderabad(HYD),12:30,New Delhi(DEL),17:25,4h 55m,Non Stop,Saver,7488,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:48.757900,295,15,7
+133,IndiGo,6E-6226/6E-5040,Hyderabad(HYD),12:30,New Delhi(DEL),17:25,4h 55m,Non Stop,Flexi,8103,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:49.027085,295,15,7
+134,IndiGo,6E-6226/6E-5040,Hyderabad(HYD),12:30,New Delhi(DEL),17:25,4h 55m,Non Stop,Super 6E,10638,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:49.283453,295,20,7
+136,IndiGo,6E-6911/6E-6525,Hyderabad(HYD),12:35,New Delhi(DEL),18:00,5h 25m,Non Stop,Saver,7488,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:51.038125,325,15,7
+137,IndiGo,6E-6911/6E-6525,Hyderabad(HYD),12:35,New Delhi(DEL),18:00,5h 25m,Non Stop,Flexi,8103,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:51.291015,325,15,7
+138,IndiGo,6E-6911/6E-6525,Hyderabad(HYD),12:35,New Delhi(DEL),18:00,5h 25m,Non Stop,Super 6E,10638,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:51.576708,325,20,7
+140,IndiGo,6E-6478/6E-6844,Hyderabad(HYD),13:00,New Delhi(DEL),18:20,5h 20m,Non Stop,Saver,7488,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:53.269787,320,15,7
+141,IndiGo,6E-6478/6E-6844,Hyderabad(HYD),13:00,New Delhi(DEL),18:20,5h 20m,Non Stop,Flexi,8103,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:53.555342,320,15,7
+142,IndiGo,6E-6478/6E-6844,Hyderabad(HYD),13:00,New Delhi(DEL),18:20,5h 20m,Non Stop,Super 6E,10638,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:53.840490,320,20,7
+144,IndiGo,6E-7118/6E-363,Hyderabad(HYD),06:45,New Delhi(DEL),12:35,5h 50m,Non Stop,Saver,8099,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:55.573235,350,15,7
+145,IndiGo,6E-7118/6E-363,Hyderabad(HYD),06:45,New Delhi(DEL),12:35,5h 50m,Non Stop,Flexi,8775,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:55.846276,350,15,7
+146,IndiGo,6E-7118/6E-363,Hyderabad(HYD),06:45,New Delhi(DEL),12:35,5h 50m,Non Stop,Super 6E,11249,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:56.126198,350,20,7
+148,IndiGo,6E-307/6E-2321,Hyderabad(HYD),09:40,New Delhi(DEL),14:35,4h 55m,Non Stop,Saver,8771,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:07:57.815684,295,15,7
+149,IndiGo,6E-307/6E-2321,Hyderabad(HYD),09:40,New Delhi(DEL),14:35,4h 55m,Non Stop,Flexi,9514,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:07:58.109213,295,15,7
+150,IndiGo,6E-307/6E-2321,Hyderabad(HYD),09:40,New Delhi(DEL),14:35,4h 55m,Non Stop,Super 6E,11921,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:07:58.350704,295,20,7
+152,IndiGo,6E-531/6E-404,Hyderabad(HYD),05:05,New Delhi(DEL),10:45,5h 40m,Non Stop,Saver,9509,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:00.075874,340,15,7
+153,IndiGo,6E-531/6E-404,Hyderabad(HYD),05:05,New Delhi(DEL),10:45,5h 40m,Non Stop,Flexi,10327,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:00.365790,340,15,7
+154,IndiGo,6E-531/6E-404,Hyderabad(HYD),05:05,New Delhi(DEL),10:45,5h 40m,Non Stop,Super 6E,12659,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:00.642376,340,20,7
+156,IndiGo,6E-362/6E-6193,Hyderabad(HYD),11:10,New Delhi(DEL),16:45,5h 35m,Non Stop,Saver,9509,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:02.393070,335,15,7
+157,IndiGo,6E-362/6E-6193,Hyderabad(HYD),11:10,New Delhi(DEL),16:45,5h 35m,Non Stop,Flexi,10327,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:02.644551,335,15,7
+158,IndiGo,6E-362/6E-6193,Hyderabad(HYD),11:10,New Delhi(DEL),16:45,5h 35m,Non Stop,Super 6E,12659,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:02.917061,335,20,7
+160,Air India Express,IX-2948/IX-1198,Hyderabad(HYD),06:05,New Delhi(DEL),12:20,6h 15m,Non Stop,Value,10184,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:04.666987,375,15,7
+161,Air India Express,IX-2948/IX-1198,Hyderabad(HYD),06:05,New Delhi(DEL),12:20,6h 15m,Non Stop,Classic,10814,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:04.937768,375,15,7
+162,Air India Express,IX-2948/IX-1198,Hyderabad(HYD),06:05,New Delhi(DEL),12:20,6h 15m,Non Stop,Flexi,11654,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:05.190032,375,20,7
+164,IndiGo,6E-6338/6E-5096,Hyderabad(HYD),10:40,New Delhi(DEL),14:55,4h 15m,Non Stop,Saver,10320,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:06.871693,255,15,7
+165,IndiGo,6E-6338/6E-5096,Hyderabad(HYD),10:40,New Delhi(DEL),14:55,4h 15m,Non Stop,Flexi,11219,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:07.116523,255,15,7
+166,IndiGo,6E-6338/6E-5096,Hyderabad(HYD),10:40,New Delhi(DEL),14:55,4h 15m,Non Stop,Super 6E,13470,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:07.386556,255,20,7
+168,IndiGo,6E-6197/6E-6689,Hyderabad(HYD),16:25,New Delhi(DEL),21:40,5h 15m,Non Stop,Saver,10320,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:09.033519,315,15,7
+169,IndiGo,6E-6197/6E-6689,Hyderabad(HYD),16:25,New Delhi(DEL),21:40,5h 15m,Non Stop,Flexi,11219,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:09.333431,315,15,7
+170,IndiGo,6E-6197/6E-6689,Hyderabad(HYD),16:25,New Delhi(DEL),21:40,5h 15m,Non Stop,Super 6E,13470,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:09.612323,315,20,7
+172,IndiGo,6E-186/6E-6031,Hyderabad(HYD),17:40,New Delhi(DEL),23:00,5h 20m,Non Stop,Saver,10320,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:11.313811,320,15,7
+173,IndiGo,6E-186/6E-6031,Hyderabad(HYD),17:40,New Delhi(DEL),23:00,5h 20m,Non Stop,Flexi,11219,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:11.617722,320,15,7
+174,IndiGo,6E-186/6E-6031,Hyderabad(HYD),17:40,New Delhi(DEL),23:00,5h 20m,Non Stop,Super 6E,13470,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:11.871678,320,20,7
+176,SpiceJet,SG-657/SG-2990,Hyderabad(HYD),09:15,New Delhi(DEL),21:40,12h 25m,Non Stop,Spice Saver,10584,Yes,Yes,"Preferred: Chargeable
+SpiceMax: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:13.632010,745,15,7
+177,SpiceJet,SG-657/SG-2990,Hyderabad(HYD),09:15,New Delhi(DEL),21:40,12h 25m,Non Stop,Spice Max,13524,Yes,Yes,Free,15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:13.917266,745,15,7
+180,IndiGo,6E-6471/6E-5130,Hyderabad(HYD),05:45,New Delhi(DEL),10:10,4h 25m,Non Stop,Saver,10904,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:15.647535,265,15,7
+181,IndiGo,6E-6471/6E-5130,Hyderabad(HYD),05:45,New Delhi(DEL),10:10,4h 25m,Non Stop,Flexi,11744,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:15.914823,265,15,7
+182,IndiGo,6E-6471/6E-5130,Hyderabad(HYD),05:45,New Delhi(DEL),10:10,4h 25m,Non Stop,Super 6E,14054,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:16.247815,265,20,7
+184,Air India Express,IX-2835/IX-1252,Hyderabad(HYD),11:45,New Delhi(DEL),16:20,4h 35m,Non Stop,Value,10942,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:17.967762,275,15,7
+185,Air India Express,IX-2835/IX-1252,Hyderabad(HYD),11:45,New Delhi(DEL),16:20,4h 35m,Non Stop,Flexi,14459,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:18.252586,275,20,7
+186,Air India Express,IX-2835/IX-1252,Hyderabad(HYD),11:45,New Delhi(DEL),16:20,4h 35m,Non Stop,Business,30503,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:18.506802,275,25,7
+188,IndiGo,6E-6151/6E-230,Hyderabad(HYD),10:00,New Delhi(DEL),15:50,5h 50m,Non Stop,Saver,11221,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:20.095862,350,15,7
+189,IndiGo,6E-6151/6E-230,Hyderabad(HYD),10:00,New Delhi(DEL),15:50,5h 50m,Non Stop,Flexi,12068,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:20.310633,350,15,7
+190,IndiGo,6E-6151/6E-230,Hyderabad(HYD),10:00,New Delhi(DEL),15:50,5h 50m,Non Stop,Super 6E,15732,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:20.677155,350,20,7
+192,Air India,IX-9916/AI-2496,Hyderabad(HYD),14:45,New Delhi(DEL),11:20,20h 35m,Non Stop,Value,11405,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:22.407981,1235,15,7
+193,Air India,IX-9916/AI-2496,Hyderabad(HYD),14:45,New Delhi(DEL),11:20,20h 35m,Non Stop,Classic,12459,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:22.680495,1235,20,7
+194,Air India,IX-9916/AI-2496,Hyderabad(HYD),14:45,New Delhi(DEL),11:20,20h 35m,Non Stop,Flexi,14559,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:22.926756,1235,25,7
+196,Air India Express,IX-2870/IX-1287,Hyderabad(HYD),06:15,New Delhi(DEL),13:10,6h 55m,Non Stop,Value,11713,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:24.545485,415,15,7
+197,Air India Express,IX-2870/IX-1287,Hyderabad(HYD),06:15,New Delhi(DEL),13:10,6h 55m,Non Stop,Classic,12343,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:24.788950,415,15,7
+198,Air India Express,IX-2870/IX-1287,Hyderabad(HYD),06:15,New Delhi(DEL),13:10,6h 55m,Non Stop,Flexi,13183,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:25.061598,415,20,7
+199,Air India Express,IX-2870/IX-1287,Hyderabad(HYD),06:15,New Delhi(DEL),13:10,6h 55m,Non Stop,Business,46174,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:25.320868,415,25,7
+200,IndiGo,6E-243/6E-6723,Hyderabad(HYD),07:40,New Delhi(DEL),13:35,5h 55m,Non Stop,Saver,11870,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:26.984727,355,15,7
+201,IndiGo,6E-243/6E-6723,Hyderabad(HYD),07:40,New Delhi(DEL),13:35,5h 55m,Non Stop,Flexi,12643,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:27.263188,355,15,7
+202,IndiGo,6E-243/6E-6723,Hyderabad(HYD),07:40,New Delhi(DEL),13:35,5h 55m,Non Stop,Super 6E,17416,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:27.525574,355,20,7
+204,Air India,IX-9573/AI-2804,Hyderabad(HYD),06:20,New Delhi(DEL),12:55,6h 35m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:29.182394,395,15,7
+205,Air India,IX-9573/AI-2804,Hyderabad(HYD),06:20,New Delhi(DEL),12:55,6h 35m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:29.440607,395,20,7
+206,Air India,IX-9573/AI-2804,Hyderabad(HYD),06:20,New Delhi(DEL),12:55,6h 35m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:29.679817,395,25,7
+208,Air India,IX-9573/AI-508,Hyderabad(HYD),06:20,New Delhi(DEL),13:55,7h 35m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:31.362200,455,15,7
+209,Air India,IX-9573/AI-508,Hyderabad(HYD),06:20,New Delhi(DEL),13:55,7h 35m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:31.631524,455,20,7
+210,Air India,IX-9573/AI-508,Hyderabad(HYD),06:20,New Delhi(DEL),13:55,7h 35m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:31.894703,455,25,7
+212,Air India,IX-9573/AI-428,Hyderabad(HYD),06:20,New Delhi(DEL),17:30,11h 10m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:33.603475,670,15,7
+213,Air India,IX-9573/AI-428,Hyderabad(HYD),06:20,New Delhi(DEL),17:30,11h 10m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:33.855429,670,20,7
+214,Air India,IX-9573/AI-428,Hyderabad(HYD),06:20,New Delhi(DEL),17:30,11h 10m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:34.092224,670,25,7
+216,Air India,IX-9573/AI-2511,Hyderabad(HYD),06:20,New Delhi(DEL),18:00,11h 40m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:35.813006,700,15,7
+217,Air India,IX-9573/AI-2511,Hyderabad(HYD),06:20,New Delhi(DEL),18:00,11h 40m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:36.139444,700,20,7
+218,Air India,IX-9573/AI-2511,Hyderabad(HYD),06:20,New Delhi(DEL),18:00,11h 40m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:36.427086,700,25,7
+220,Air India,IX-9573/AI-2418,Hyderabad(HYD),06:20,New Delhi(DEL),19:40,13h 20m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:38.112786,800,15,7
+221,Air India,IX-9573/AI-2418,Hyderabad(HYD),06:20,New Delhi(DEL),19:40,13h 20m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:38.391802,800,20,7
+222,Air India,IX-9573/AI-2418,Hyderabad(HYD),06:20,New Delhi(DEL),19:40,13h 20m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:38.646908,800,25,7
+224,Air India,IX-9573/AI-2665,Hyderabad(HYD),06:20,New Delhi(DEL),22:30,16h 10m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:40.245680,970,15,7
+225,Air India,IX-9573/AI-2665,Hyderabad(HYD),06:20,New Delhi(DEL),22:30,16h 10m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:40.486729,970,20,7
+226,Air India,IX-9573/AI-2665,Hyderabad(HYD),06:20,New Delhi(DEL),22:30,16h 10m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:40.730326,970,25,7
+228,Air India,IX-9573/AI-2488,Hyderabad(HYD),06:20,New Delhi(DEL),01:25,19h 05m,Non Stop,Value,11892,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:42.411109,1145,15,7
+229,Air India,IX-9573/AI-2488,Hyderabad(HYD),06:20,New Delhi(DEL),01:25,19h 05m,Non Stop,Classic,12947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:42.693842,1145,20,7
+230,Air India,IX-9573/AI-2488,Hyderabad(HYD),06:20,New Delhi(DEL),01:25,19h 05m,Non Stop,Flexi,15047,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:42.936021,1145,25,7
+232,Air India Express,IX-2835/IX-1270,Hyderabad(HYD),11:45,New Delhi(DEL),22:20,10h 35m,Non Stop,Value,12062,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:44.562880,635,15,7
+233,Air India Express,IX-2835/IX-1270,Hyderabad(HYD),11:45,New Delhi(DEL),22:20,10h 35m,Non Stop,Flexi,15579,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:44.880611,635,20,7
+234,Air India Express,IX-2835/IX-1270,Hyderabad(HYD),11:45,New Delhi(DEL),22:20,10h 35m,Non Stop,Business,30503,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:45.224968,635,25,7
+236,Air India Express,IX-2746/IX-1270,Hyderabad(HYD),14:45,New Delhi(DEL),22:20,7h 35m,Non Stop,Value,12062,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:46.840882,455,15,7
+237,Air India Express,IX-2746/IX-1270,Hyderabad(HYD),14:45,New Delhi(DEL),22:20,7h 35m,Non Stop,Flexi,15579,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:47.095472,455,20,7
+238,Air India Express,IX-2746/IX-1270,Hyderabad(HYD),14:45,New Delhi(DEL),22:20,7h 35m,Non Stop,Business,30503,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:47.340754,455,25,7
+240,Air India,IX-9573/AI-2814,Hyderabad(HYD),06:20,New Delhi(DEL),00:55,18h 35m,Non Stop,Value,12437,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:49.018324,1115,15,7
+241,Air India,IX-9573/AI-2814,Hyderabad(HYD),06:20,New Delhi(DEL),00:55,18h 35m,Non Stop,Classic,13493,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:49.263874,1115,20,7
+242,Air India,IX-9573/AI-2814,Hyderabad(HYD),06:20,New Delhi(DEL),00:55,18h 35m,Non Stop,Flexi,15593,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:49.533491,1115,25,7
+244,Air India,IX-9573/AI-2818,Hyderabad(HYD),06:20,New Delhi(DEL),22:55,16h 35m,Non Stop,Value,13118,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:51.232177,995,15,7
+245,Air India,IX-9573/AI-2818,Hyderabad(HYD),06:20,New Delhi(DEL),22:55,16h 35m,Non Stop,Classic,14176,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:51.521692,995,20,7
+246,Air India,IX-9573/AI-2818,Hyderabad(HYD),06:20,New Delhi(DEL),22:55,16h 35m,Non Stop,Flexi,16276,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:51.793003,995,25,7
+248,IndiGo,6E-537/6E-370,Hyderabad(HYD),12:05,New Delhi(DEL),17:35,5h 30m,Non Stop,Saver,13273,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:53.391296,330,15,7
+249,IndiGo,6E-537/6E-370,Hyderabad(HYD),12:05,New Delhi(DEL),17:35,5h 30m,Non Stop,Flexi,14467,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:08:53.619893,330,15,7
+250,IndiGo,6E-537/6E-370,Hyderabad(HYD),12:05,New Delhi(DEL),17:35,5h 30m,Non Stop,Super 6E,16423,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:08:53.865290,330,20,7
+252,Air India,IX-9896/AI-2904,Hyderabad(HYD),18:25,New Delhi(DEL),23:35,5h 10m,Non Stop,Value,13391,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:55.548463,310,15,7
+253,Air India,IX-9896/AI-2904,Hyderabad(HYD),18:25,New Delhi(DEL),23:35,5h 10m,Non Stop,Classic,14447,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:55.797174,310,20,7
+254,Air India,IX-9896/AI-2904,Hyderabad(HYD),18:25,New Delhi(DEL),23:35,5h 10m,Non Stop,Flexi,16547,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:56.075502,310,25,7
+256,Air India,IX-9896/AI-2572,Hyderabad(HYD),18:25,New Delhi(DEL),11:30,17h 05m,Non Stop,Value,13391,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:08:57.778286,1025,15,7
+257,Air India,IX-9896/AI-2572,Hyderabad(HYD),18:25,New Delhi(DEL),11:30,17h 05m,Non Stop,Classic,14447,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:08:58.022022,1025,20,7
+258,Air India,IX-9896/AI-2572,Hyderabad(HYD),18:25,New Delhi(DEL),11:30,17h 05m,Non Stop,Flexi,16547,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:08:58.264502,1025,25,7
+260,Air India Express,IX-2879/IX-1340,Hyderabad(HYD),12:05,New Delhi(DEL),17:45,5h 40m,Non Stop,Value,13392,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:08:59.979857,340,15,7
+261,Air India Express,IX-2879/IX-1340,Hyderabad(HYD),12:05,New Delhi(DEL),17:45,5h 40m,Non Stop,Classic,13916,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:00.229176,340,15,7
+262,Air India Express,IX-2879/IX-1340,Hyderabad(HYD),12:05,New Delhi(DEL),17:45,5h 40m,Non Stop,Flexi,16542,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:00.466476,340,20,7
+264,Air India,IX-9834/AI-1854,Hyderabad(HYD),10:40,New Delhi(DEL),00:40,14h 00m,Non Stop,Value,13478,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:02.200732,840,15,7
+265,Air India,IX-9834/AI-1854,Hyderabad(HYD),10:40,New Delhi(DEL),00:40,14h 00m,Non Stop,Classic,14531,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:02.464066,840,20,7
+266,Air India,IX-9834/AI-1854,Hyderabad(HYD),10:40,New Delhi(DEL),00:40,14h 00m,Non Stop,Flexi,16631,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:02.715410,840,25,7
+268,Air India,IX-9542/AI-1854,Hyderabad(HYD),19:55,New Delhi(DEL),00:40,4h 45m,Non Stop,Value,13478,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:04.341484,285,15,7
+269,Air India,IX-9542/AI-1854,Hyderabad(HYD),19:55,New Delhi(DEL),00:40,4h 45m,Non Stop,Classic,14531,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:04.606788,285,20,7
+270,Air India,IX-9542/AI-1854,Hyderabad(HYD),19:55,New Delhi(DEL),00:40,4h 45m,Non Stop,Flexi,16631,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:04.908021,285,25,7
+272,IndiGo,6E-6066/6E-869,Hyderabad(HYD),09:20,New Delhi(DEL),14:45,5h 25m,Non Stop,Saver,13495,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:06.569897,325,15,7
+273,IndiGo,6E-6066/6E-869,Hyderabad(HYD),09:20,New Delhi(DEL),14:45,5h 25m,Non Stop,Flexi,14872,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:06.809838,325,15,7
+274,IndiGo,6E-6066/6E-869,Hyderabad(HYD),09:20,New Delhi(DEL),14:45,5h 25m,Non Stop,Super 6E,17364,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:07.056459,325,20,7
+276,IndiGo,6E-598/6E-6834,Hyderabad(HYD),18:15,New Delhi(DEL),23:55,5h 40m,Non Stop,Saver,13582,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:08.703205,340,15,7
+277,IndiGo,6E-598/6E-6834,Hyderabad(HYD),18:15,New Delhi(DEL),23:55,5h 40m,Non Stop,Flexi,14422,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:08.946448,340,15,7
+278,IndiGo,6E-598/6E-6834,Hyderabad(HYD),18:15,New Delhi(DEL),23:55,5h 40m,Non Stop,Super 6E,19772,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:09.246772,340,20,7
+280,Air India,IX-9573/AI-2661,Hyderabad(HYD),06:20,New Delhi(DEL),23:55,17h 35m,Non Stop,Value,13632,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:10.880838,1055,15,7
+281,Air India,IX-9573/AI-2661,Hyderabad(HYD),06:20,New Delhi(DEL),23:55,17h 35m,Non Stop,Classic,14690,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:11.095010,1055,20,7
+282,Air India,IX-9573/AI-2661,Hyderabad(HYD),06:20,New Delhi(DEL),23:55,17h 35m,Non Stop,Flexi,16790,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:11.331762,1055,25,7
+284,IndiGo,6E-6593/6E-6790,Hyderabad(HYD),13:20,New Delhi(DEL),19:20,6h 00m,Non Stop,Saver,14042,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:12.982456,360,15,7
+285,IndiGo,6E-6593/6E-6790,Hyderabad(HYD),13:20,New Delhi(DEL),19:20,6h 00m,Non Stop,Flexi,15433,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:13.247410,360,15,7
+286,IndiGo,6E-6593/6E-6790,Hyderabad(HYD),13:20,New Delhi(DEL),19:20,6h 00m,Non Stop,Super 6E,17871,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:13.529609,360,20,7
+288,IndiGo,6E-940/6E-6436,Hyderabad(HYD),09:50,New Delhi(DEL),15:25,5h 35m,Non Stop,Saver,14081,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:15.198808,335,15,7
+289,IndiGo,6E-940/6E-6436,Hyderabad(HYD),09:50,New Delhi(DEL),15:25,5h 35m,Non Stop,Flexi,15052,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:15.414595,335,15,7
+290,IndiGo,6E-940/6E-6436,Hyderabad(HYD),09:50,New Delhi(DEL),15:25,5h 35m,Non Stop,Super 6E,17231,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:15.659769,335,20,7
+292,IndiGo,6E-6167/6E-6489,Hyderabad(HYD),19:20,New Delhi(DEL),00:55,5h 35m,Non Stop,Saver,14092,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:17.318384,335,15,7
+293,IndiGo,6E-6167/6E-6489,Hyderabad(HYD),19:20,New Delhi(DEL),00:55,5h 35m,Non Stop,Flexi,15116,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:17.506537,335,15,7
+294,IndiGo,6E-6167/6E-6489,Hyderabad(HYD),19:20,New Delhi(DEL),00:55,5h 35m,Non Stop,Super 6E,17609,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:17.712587,335,20,7
+296,IndiGo,6E-514/6E-2761,Hyderabad(HYD),13:40,New Delhi(DEL),18:50,5h 10m,Non Stop,Saver,14170,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:19.386716,310,15,7
+297,IndiGo,6E-514/6E-2761,Hyderabad(HYD),13:40,New Delhi(DEL),18:50,5h 10m,Non Stop,Flexi,14886,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:19.632669,310,15,7
+298,IndiGo,6E-514/6E-2761,Hyderabad(HYD),13:40,New Delhi(DEL),18:50,5h 10m,Non Stop,Super 6E,20882,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:19.879419,310,20,7
+300,Air India Express,IX-2872/IX-1082,Hyderabad(HYD),11:35,New Delhi(DEL),21:25,9h 50m,Non Stop,Value,14365,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:21.515535,590,15,7
+301,Air India Express,IX-2872/IX-1082,Hyderabad(HYD),11:35,New Delhi(DEL),21:25,9h 50m,Non Stop,Flexi,17515,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:21.779792,590,20,7
+302,Air India Express,IX-2872/IX-1082,Hyderabad(HYD),11:35,New Delhi(DEL),21:25,9h 50m,Non Stop,Business,56235,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:22.131376,590,25,7
+304,Air India Express,IX-2872/IX-1180,Hyderabad(HYD),11:35,New Delhi(DEL),22:25,10h 50m,Non Stop,Value,14365,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:24.137071,650,15,7
+305,Air India Express,IX-2872/IX-1180,Hyderabad(HYD),11:35,New Delhi(DEL),22:25,10h 50m,Non Stop,Flexi,17515,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:24.495560,650,20,7
+306,Air India Express,IX-2872/IX-1180,Hyderabad(HYD),11:35,New Delhi(DEL),22:25,10h 50m,Non Stop,Business,56235,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:24.837099,650,25,7
+308,IndiGo,6E-6291/6E-2158,Hyderabad(HYD),10:45,New Delhi(DEL),16:00,5h 15m,Non Stop,Saver,14459,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:26.817760,315,15,7
+309,IndiGo,6E-6291/6E-2158,Hyderabad(HYD),10:45,New Delhi(DEL),16:00,5h 15m,Non Stop,Flexi,15771,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:27.150479,315,15,7
+310,IndiGo,6E-6291/6E-2158,Hyderabad(HYD),10:45,New Delhi(DEL),16:00,5h 15m,Non Stop,Super 6E,17609,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:09:27.482056,315,20,7
+312,Air India,IX-9560/AI-1814,Hyderabad(HYD),05:35,New Delhi(DEL),12:20,6h 45m,Non Stop,Value,14568,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:29.490125,405,15,7
+313,Air India,IX-9560/AI-1814,Hyderabad(HYD),05:35,New Delhi(DEL),12:20,6h 45m,Non Stop,Classic,15620,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:29.823113,405,20,7
+314,Air India,IX-9560/AI-1814,Hyderabad(HYD),05:35,New Delhi(DEL),12:20,6h 45m,Non Stop,Flexi,17718,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:30.149653,405,25,7
+316,Air India Express,IX-2937/IX-1040,Hyderabad(HYD),10:50,New Delhi(DEL),21:55,11h 05m,Non Stop,Value,14591,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:32.083504,665,15,7
+317,Air India Express,IX-2937/IX-1040,Hyderabad(HYD),10:50,New Delhi(DEL),21:55,11h 05m,Non Stop,Classic,15011,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:32.405345,665,15,7
+318,Air India Express,IX-2937/IX-1040,Hyderabad(HYD),10:50,New Delhi(DEL),21:55,11h 05m,Non Stop,Flexi,17427,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:32.699967,665,20,7
+320,Air India,IX-9587/AI-1828,Hyderabad(HYD),17:10,New Delhi(DEL),00:30,7h 20m,Non Stop,Value,14704,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:34.616741,440,15,7
+321,Air India,IX-9587/AI-1828,Hyderabad(HYD),17:10,New Delhi(DEL),00:30,7h 20m,Non Stop,Classic,15760,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:34.931333,440,20,7
+322,Air India,IX-9587/AI-1828,Hyderabad(HYD),17:10,New Delhi(DEL),00:30,7h 20m,Non Stop,Flexi,17860,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:35.248151,440,25,7
+324,Air India,IX-9573/AI-2802,Hyderabad(HYD),06:20,New Delhi(DEL),22:10,15h 50m,Non Stop,Value,14850,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:37.153488,950,15,7
+325,Air India,IX-9573/AI-2802,Hyderabad(HYD),06:20,New Delhi(DEL),22:10,15h 50m,Non Stop,Classic,15908,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:37.478726,950,20,7
+326,Air India,IX-9573/AI-2802,Hyderabad(HYD),06:20,New Delhi(DEL),22:10,15h 50m,Non Stop,Flexi,18008,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:37.807842,950,25,7
+328,Air India Express,IX-2872/IX-1080,Hyderabad(HYD),11:35,New Delhi(DEL),18:00,6h 25m,Non Stop,Value,14889,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:39.794120,385,15,7
+329,Air India Express,IX-2872/IX-1080,Hyderabad(HYD),11:35,New Delhi(DEL),18:00,6h 25m,Non Stop,Flexi,18039,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:40.197021,385,20,7
+332,Air India Express,IX-2872/IX-2990,Hyderabad(HYD),11:35,New Delhi(DEL),20:00,8h 25m,Non Stop,Value,14889,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:09:42.736001,505,15,7
+333,Air India Express,IX-2872/IX-2990,Hyderabad(HYD),11:35,New Delhi(DEL),20:00,8h 25m,Non Stop,Flexi,18039,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:43.051770,505,20,7
+334,Air India Express,IX-2872/IX-2990,Hyderabad(HYD),11:35,New Delhi(DEL),20:00,8h 25m,Non Stop,Business,56235,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:09:43.369709,505,25,7
+336,Air India,IX-9571/AI-2418,Hyderabad(HYD),08:30,New Delhi(DEL),19:40,11h 10m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:45.290325,670,15,7
+337,Air India,IX-9571/AI-2418,Hyderabad(HYD),08:30,New Delhi(DEL),19:40,11h 10m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:45.593576,670,20,7
+338,Air India,IX-9571/AI-2418,Hyderabad(HYD),08:30,New Delhi(DEL),19:40,11h 10m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:45.897534,670,25,7
+340,Air India,IX-9571/AI-2665,Hyderabad(HYD),08:30,New Delhi(DEL),22:30,14h 00m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:47.812153,840,15,7
+341,Air India,IX-9571/AI-2665,Hyderabad(HYD),08:30,New Delhi(DEL),22:30,14h 00m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:48.124859,840,20,7
+342,Air India,IX-9571/AI-2665,Hyderabad(HYD),08:30,New Delhi(DEL),22:30,14h 00m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:48.427622,840,25,7
+344,Air India,IX-9571/AI-2488,Hyderabad(HYD),08:30,New Delhi(DEL),01:25,16h 55m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:50.343515,1015,15,7
+345,Air India,IX-9571/AI-2488,Hyderabad(HYD),08:30,New Delhi(DEL),01:25,16h 55m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:50.653402,1015,20,7
+346,Air India,IX-9571/AI-2488,Hyderabad(HYD),08:30,New Delhi(DEL),01:25,16h 55m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:50.969211,1015,25,7
+348,Air India,IX-9575/AI-428,Hyderabad(HYD),10:50,New Delhi(DEL),17:30,6h 40m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:52.890188,400,15,7
+349,Air India,IX-9575/AI-428,Hyderabad(HYD),10:50,New Delhi(DEL),17:30,6h 40m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:53.204105,400,20,7
+350,Air India,IX-9575/AI-428,Hyderabad(HYD),10:50,New Delhi(DEL),17:30,6h 40m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:53.515581,400,25,7
+352,Air India,IX-9575/AI-2511,Hyderabad(HYD),10:50,New Delhi(DEL),18:00,7h 10m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:55.446146,430,15,7
+353,Air India,IX-9575/AI-2511,Hyderabad(HYD),10:50,New Delhi(DEL),18:00,7h 10m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:55.751948,430,20,7
+354,Air India,IX-9575/AI-2511,Hyderabad(HYD),10:50,New Delhi(DEL),18:00,7h 10m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:56.067344,430,25,7
+356,Air India,IX-9575/AI-2418,Hyderabad(HYD),10:50,New Delhi(DEL),19:40,8h 50m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:09:57.966400,530,15,7
+357,Air India,IX-9575/AI-2418,Hyderabad(HYD),10:50,New Delhi(DEL),19:40,8h 50m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:09:58.278847,530,20,7
+358,Air India,IX-9575/AI-2418,Hyderabad(HYD),10:50,New Delhi(DEL),19:40,8h 50m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:09:58.589710,530,25,7
+360,Air India,IX-9575/AI-2665,Hyderabad(HYD),10:50,New Delhi(DEL),22:30,11h 40m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:00.495439,700,15,7
+361,Air India,IX-9575/AI-2665,Hyderabad(HYD),10:50,New Delhi(DEL),22:30,11h 40m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:00.784139,700,20,7
+362,Air India,IX-9575/AI-2665,Hyderabad(HYD),10:50,New Delhi(DEL),22:30,11h 40m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:01.083228,700,25,7
+364,Air India,IX-9575/AI-2488,Hyderabad(HYD),10:50,New Delhi(DEL),01:25,14h 35m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:03.145673,875,15,7
+365,Air India,IX-9575/AI-2488,Hyderabad(HYD),10:50,New Delhi(DEL),01:25,14h 35m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:03.462707,875,20,7
+366,Air India,IX-9575/AI-2488,Hyderabad(HYD),10:50,New Delhi(DEL),01:25,14h 35m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:03.773623,875,25,7
+368,Air India,IX-9575/AI-2810,Hyderabad(HYD),10:50,New Delhi(DEL),08:45,21h 55m,Non Stop,Value,14977,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:05.689879,1315,15,7
+369,Air India,IX-9575/AI-2810,Hyderabad(HYD),10:50,New Delhi(DEL),08:45,21h 55m,Non Stop,Classic,16029,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:06.001010,1315,20,7
+370,Air India,IX-9575/AI-2810,Hyderabad(HYD),10:50,New Delhi(DEL),08:45,21h 55m,Non Stop,Flexi,18129,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:06.302327,1315,25,7
+372,Air India,IX-9587/AI-1858,Hyderabad(HYD),17:10,New Delhi(DEL),02:25,9h 15m,Non Stop,Value,15171,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:08.214565,555,15,7
+373,Air India,IX-9587/AI-1858,Hyderabad(HYD),17:10,New Delhi(DEL),02:25,9h 15m,Non Stop,Classic,16227,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:08.526609,555,20,7
+374,Air India,IX-9587/AI-1858,Hyderabad(HYD),17:10,New Delhi(DEL),02:25,9h 15m,Non Stop,Flexi,18327,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:08.824306,555,25,7
+376,Air India,IX-9571/AI-2814,Hyderabad(HYD),08:30,New Delhi(DEL),00:55,16h 25m,Non Stop,Value,15522,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:10.729614,985,15,7
+377,Air India,IX-9571/AI-2814,Hyderabad(HYD),08:30,New Delhi(DEL),00:55,16h 25m,Non Stop,Classic,16575,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:11.042377,985,20,7
+378,Air India,IX-9571/AI-2814,Hyderabad(HYD),08:30,New Delhi(DEL),00:55,16h 25m,Non Stop,Flexi,18675,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:11.345841,985,25,7
+380,Air India,IX-9575/AI-2814,Hyderabad(HYD),10:50,New Delhi(DEL),00:55,14h 05m,Non Stop,Value,15522,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:13.250152,845,15,7
+381,Air India,IX-9575/AI-2814,Hyderabad(HYD),10:50,New Delhi(DEL),00:55,14h 05m,Non Stop,Classic,16575,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:13.571385,845,20,7
+382,Air India,IX-9575/AI-2814,Hyderabad(HYD),10:50,New Delhi(DEL),00:55,14h 05m,Non Stop,Flexi,18675,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:13.884813,845,25,7
+384,Air India,IX-9978/AI-2404,Hyderabad(HYD),02:55,New Delhi(DEL),07:45,4h 50m,Non Stop,Value,15819,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:15.797476,290,15,7
+385,Air India,IX-9978/AI-2404,Hyderabad(HYD),02:55,New Delhi(DEL),07:45,4h 50m,Non Stop,Classic,16869,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:16.251835,290,20,7
+386,Air India,IX-9978/AI-2404,Hyderabad(HYD),02:55,New Delhi(DEL),07:45,4h 50m,Non Stop,Flexi,18963,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:16.548895,290,25,7
+388,Air India,IX-9978/AI-1804,Hyderabad(HYD),02:55,New Delhi(DEL),00:15,21h 20m,Non Stop,Value,15819,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:18.450740,1280,15,7
+389,Air India,IX-9978/AI-1804,Hyderabad(HYD),02:55,New Delhi(DEL),00:15,21h 20m,Non Stop,Classic,16869,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:18.760028,1280,20,7
+390,Air India,IX-9978/AI-1804,Hyderabad(HYD),02:55,New Delhi(DEL),00:15,21h 20m,Non Stop,Flexi,18963,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:19.074740,1280,25,7
+392,Air India,IX-9575/AI-2818,Hyderabad(HYD),10:50,New Delhi(DEL),22:55,12h 05m,Non Stop,Value,16194,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:20.989654,725,15,7
+393,Air India,IX-9575/AI-2818,Hyderabad(HYD),10:50,New Delhi(DEL),22:55,12h 05m,Non Stop,Classic,17246,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:21.303106,725,20,7
+394,Air India,IX-9575/AI-2818,Hyderabad(HYD),10:50,New Delhi(DEL),22:55,12h 05m,Non Stop,Flexi,19338,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:21.614160,725,25,7
+396,Air India Express,IX-2807/IX-1058,Hyderabad(HYD),05:35,New Delhi(DEL),10:55,5h 20m,Non Stop,Value,16677,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:10:23.588299,320,15,7
+397,Air India Express,IX-2807/IX-1058,Hyderabad(HYD),05:35,New Delhi(DEL),10:55,5h 20m,Non Stop,Classic,17201,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:23.904883,320,15,7
+398,Air India Express,IX-2807/IX-1058,Hyderabad(HYD),05:35,New Delhi(DEL),10:55,5h 20m,Non Stop,Flexi,19827,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:24.216507,320,20,7
+399,Air India Express,IX-2807/IX-1058,Hyderabad(HYD),05:35,New Delhi(DEL),10:55,5h 20m,Non Stop,Business,38331,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:24.518857,320,25,7
+400,Air India,IX-9575/AI-2661,Hyderabad(HYD),10:50,New Delhi(DEL),23:55,13h 05m,Non Stop,Value,16707,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:26.365282,785,15,7
+401,Air India,IX-9575/AI-2661,Hyderabad(HYD),10:50,New Delhi(DEL),23:55,13h 05m,Non Stop,Classic,17758,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:26.673610,785,20,7
+402,Air India,IX-9575/AI-2661,Hyderabad(HYD),10:50,New Delhi(DEL),23:55,13h 05m,Non Stop,Flexi,19850,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:26.979484,785,25,7
+404,Air India Express,IX-2883/IX-1042,Hyderabad(HYD),16:15,New Delhi(DEL),00:40,8h 25m,Non Stop,Value,16797,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:10:28.875075,505,15,7
+405,Air India Express,IX-2883/IX-1042,Hyderabad(HYD),16:15,New Delhi(DEL),00:40,8h 25m,Non Stop,Flexi,19947,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:29.185089,505,20,7
+408,IndiGo,6E-618/6E-579,Hyderabad(HYD),05:40,New Delhi(DEL),11:10,5h 30m,Non Stop,Saver,16929,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:10:31.148029,330,15,7
+409,IndiGo,6E-618/6E-579,Hyderabad(HYD),05:40,New Delhi(DEL),11:10,5h 30m,Non Stop,Flexi,18193,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:31.452271,330,15,7
+410,IndiGo,6E-618/6E-579,Hyderabad(HYD),05:40,New Delhi(DEL),11:10,5h 30m,Non Stop,Super 6E,20345,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:10:31.756086,330,20,7
+412,Air India,IX-9589/AI-2474,Hyderabad(HYD),07:10,New Delhi(DEL),23:05,15h 55m,Non Stop,Value,17496,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:33.648994,955,15,7
+413,Air India,IX-9589/AI-2474,Hyderabad(HYD),07:10,New Delhi(DEL),23:05,15h 55m,Non Stop,Classic,18553,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:33.969902,955,20,7
+414,Air India,IX-9589/AI-2474,Hyderabad(HYD),07:10,New Delhi(DEL),23:05,15h 55m,Non Stop,Flexi,20653,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:34.281010,955,25,7
+416,Air India,IX-9589/AI-1828,Hyderabad(HYD),07:10,New Delhi(DEL),00:30,17h 20m,Non Stop,Value,17496,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:36.184775,1040,15,7
+417,Air India,IX-9589/AI-1828,Hyderabad(HYD),07:10,New Delhi(DEL),00:30,17h 20m,Non Stop,Classic,18553,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:36.495376,1040,20,7
+418,Air India,IX-9589/AI-1828,Hyderabad(HYD),07:10,New Delhi(DEL),00:30,17h 20m,Non Stop,Flexi,20653,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:36.806212,1040,25,7
+420,Air India,IX-9589/AI-1858,Hyderabad(HYD),07:10,New Delhi(DEL),02:25,19h 15m,Non Stop,Value,17496,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:38.710760,1155,15,7
+421,Air India,IX-9589/AI-1858,Hyderabad(HYD),07:10,New Delhi(DEL),02:25,19h 15m,Non Stop,Classic,18553,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:39.024215,1155,20,7
+422,Air India,IX-9589/AI-1858,Hyderabad(HYD),07:10,New Delhi(DEL),02:25,19h 15m,Non Stop,Flexi,20653,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:39.330693,1155,25,7
+424,Air India Express,IX-2883/IX-1121,Hyderabad(HYD),16:15,New Delhi(DEL),02:45,10h 30m,Non Stop,Value,17583,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:10:41.237774,630,15,7
+425,Air India Express,IX-2883/IX-1121,Hyderabad(HYD),16:15,New Delhi(DEL),02:45,10h 30m,Non Stop,Flexi,20733,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:10:41.552906,630,20,7
+428,Air India,IX-9575/AI-2802,Hyderabad(HYD),10:50,New Delhi(DEL),22:10,11h 20m,Non Stop,Value,17935,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:43.493419,680,15,7
+429,Air India,IX-9575/AI-2802,Hyderabad(HYD),10:50,New Delhi(DEL),22:10,11h 20m,Non Stop,Classic,18990,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:43.794428,680,20,7
+430,Air India,IX-9575/AI-2802,Hyderabad(HYD),10:50,New Delhi(DEL),22:10,11h 20m,Non Stop,Flexi,21090,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:44.098529,680,25,7
+432,Air India,IX-9571/AI-508,Hyderabad(HYD),08:30,New Delhi(DEL),13:55,5h 25m,Non Stop,Value,19072,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:46.013505,325,15,7
+433,Air India,IX-9571/AI-508,Hyderabad(HYD),08:30,New Delhi(DEL),13:55,5h 25m,Non Stop,Classic,20126,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:46.317699,325,20,7
+434,Air India,IX-9571/AI-508,Hyderabad(HYD),08:30,New Delhi(DEL),13:55,5h 25m,Non Stop,Flexi,22226,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:46.627430,325,25,7
+436,Air India,IX-9571/AI-428,Hyderabad(HYD),08:30,New Delhi(DEL),17:30,9h 00m,Non Stop,Value,19072,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:48.532635,540,15,7
+437,Air India,IX-9571/AI-428,Hyderabad(HYD),08:30,New Delhi(DEL),17:30,9h 00m,Non Stop,Classic,20126,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:48.845229,540,20,7
+438,Air India,IX-9571/AI-428,Hyderabad(HYD),08:30,New Delhi(DEL),17:30,9h 00m,Non Stop,Flexi,22226,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:49.149307,540,25,7
+440,Air India,IX-9571/AI-2511,Hyderabad(HYD),08:30,New Delhi(DEL),18:00,9h 30m,Non Stop,Value,19072,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:51.054179,570,15,7
+441,Air India,IX-9571/AI-2511,Hyderabad(HYD),08:30,New Delhi(DEL),18:00,9h 30m,Non Stop,Classic,20126,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:51.361240,570,20,7
+442,Air India,IX-9571/AI-2511,Hyderabad(HYD),08:30,New Delhi(DEL),18:00,9h 30m,Non Stop,Flexi,22226,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:51.673399,570,25,7
+444,Air India,IX-9914/AI-2624,Hyderabad(HYD),11:45,New Delhi(DEL),17:25,5h 40m,Non Stop,Value,19423,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:53.583027,340,15,7
+445,Air India,IX-9914/AI-2624,Hyderabad(HYD),11:45,New Delhi(DEL),17:25,5h 40m,Non Stop,Classic,20552,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:53.898457,340,20,7
+446,Air India,IX-9914/AI-2624,Hyderabad(HYD),11:45,New Delhi(DEL),17:25,5h 40m,Non Stop,Flexi,22803,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:54.215852,340,25,7
+448,Air India,IX-9928/AI-1802,Hyderabad(HYD),07:05,New Delhi(DEL),00:10,17h 05m,Non Stop,Value,19667,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:56.132422,1025,15,7
+449,Air India,IX-9928/AI-1802,Hyderabad(HYD),07:05,New Delhi(DEL),00:10,17h 05m,Non Stop,Classic,20717,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:56.442202,1025,20,7
+450,Air India,IX-9928/AI-1802,Hyderabad(HYD),07:05,New Delhi(DEL),00:10,17h 05m,Non Stop,Flexi,22812,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:56.752936,1025,25,7
+452,Air India,IX-9978/AI-2608,Hyderabad(HYD),02:55,New Delhi(DEL),02:50,23h 55m,Non Stop,Value,19750,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:10:58.650995,1435,15,7
+453,Air India,IX-9978/AI-2608,Hyderabad(HYD),02:55,New Delhi(DEL),02:50,23h 55m,Non Stop,Classic,20799,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:10:58.958850,1435,20,7
+454,Air India,IX-9978/AI-2608,Hyderabad(HYD),02:55,New Delhi(DEL),02:50,23h 55m,Non Stop,Flexi,22891,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:10:59.255391,1435,25,7
+456,Air India,IX-9978/AI-2470,Hyderabad(HYD),02:55,New Delhi(DEL),09:55,7h 00m,Non Stop,Value,20048,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:01.132504,420,15,7
+457,Air India,IX-9978/AI-2470,Hyderabad(HYD),02:55,New Delhi(DEL),09:55,7h 00m,Non Stop,Classic,21106,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:01.427251,420,20,7
+458,Air India,IX-9978/AI-2470,Hyderabad(HYD),02:55,New Delhi(DEL),09:55,7h 00m,Non Stop,Flexi,23220,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:01.738043,420,25,7
+460,Air India,IX-9571/AI-2818,Hyderabad(HYD),08:30,New Delhi(DEL),22:55,14h 25m,Non Stop,Value,20289,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:03.643278,865,15,7
+461,Air India,IX-9571/AI-2818,Hyderabad(HYD),08:30,New Delhi(DEL),22:55,14h 25m,Non Stop,Classic,21342,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:03.959901,865,20,7
+462,Air India,IX-9571/AI-2818,Hyderabad(HYD),08:30,New Delhi(DEL),22:55,14h 25m,Non Stop,Flexi,23434,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:04.252422,865,25,7
+464,Air India,IX-9573/AI-2406,Hyderabad(HYD),06:20,New Delhi(DEL),14:10,7h 50m,Non Stop,Value,20302,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:06.227983,470,15,7
+465,Air India,IX-9573/AI-2406,Hyderabad(HYD),06:20,New Delhi(DEL),14:10,7h 50m,Non Stop,Classic,21360,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:06.547293,470,20,7
+466,Air India,IX-9573/AI-2406,Hyderabad(HYD),06:20,New Delhi(DEL),14:10,7h 50m,Non Stop,Flexi,23460,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:06.859436,470,25,7
+468,Air India,IX-9928/AI-420,Hyderabad(HYD),07:05,New Delhi(DEL),19:15,12h 10m,Non Stop,Value,20347,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:08.743437,730,15,7
+469,Air India,IX-9928/AI-420,Hyderabad(HYD),07:05,New Delhi(DEL),19:15,12h 10m,Non Stop,Classic,21393,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:09.053813,730,20,7
+470,Air India,IX-9928/AI-420,Hyderabad(HYD),07:05,New Delhi(DEL),19:15,12h 10m,Non Stop,Flexi,23486,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:09.360500,730,25,7
+472,Air India,IX-9408/AI-420,Hyderabad(HYD),12:45,New Delhi(DEL),19:15,6h 30m,Non Stop,Value,20347,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:11.243224,390,15,7
+473,Air India,IX-9408/AI-420,Hyderabad(HYD),12:45,New Delhi(DEL),19:15,6h 30m,Non Stop,Classic,21393,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:11.541537,390,20,7
+474,Air India,IX-9408/AI-420,Hyderabad(HYD),12:45,New Delhi(DEL),19:15,6h 30m,Non Stop,Flexi,23486,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:11.828998,390,25,7
+476,Air India,IX-9571/AI-2661,Hyderabad(HYD),08:30,New Delhi(DEL),23:55,15h 25m,Non Stop,Value,20801,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:13.891528,925,15,7
+477,Air India,IX-9571/AI-2661,Hyderabad(HYD),08:30,New Delhi(DEL),23:55,15h 25m,Non Stop,Classic,21855,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:14.205824,925,20,7
+478,Air India,IX-9571/AI-2661,Hyderabad(HYD),08:30,New Delhi(DEL),23:55,15h 25m,Non Stop,Flexi,23947,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:14.514798,925,25,7
+480,IndiGo,6E-6417/6E-2062,Hyderabad(HYD),17:45,New Delhi(DEL),23:20,5h 35m,Non Stop,Saver,21285,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:16.410374,335,15,7
+481,IndiGo,6E-6417/6E-2062,Hyderabad(HYD),17:45,New Delhi(DEL),23:20,5h 35m,Non Stop,Flexi,23893,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:16.708782,335,15,7
+482,IndiGo,6E-6417/6E-2062,Hyderabad(HYD),17:45,New Delhi(DEL),23:20,5h 35m,Non Stop,Super 6E,26896,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:17.011043,335,20,7
+484,Air India,IX-9571/AI-2802,Hyderabad(HYD),08:30,New Delhi(DEL),22:10,13h 40m,Non Stop,Value,22752,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:18.904819,820,15,7
+485,Air India,IX-9571/AI-2802,Hyderabad(HYD),08:30,New Delhi(DEL),22:10,13h 40m,Non Stop,Classic,23810,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:19.220641,820,20,7
+486,Air India,IX-9571/AI-2802,Hyderabad(HYD),08:30,New Delhi(DEL),22:10,13h 40m,Non Stop,Flexi,25910,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:19.535129,820,25,7
+488,Air India Express,IX-1072/IX-2678,Hyderabad(HYD),22:15,New Delhi(DEL),08:50,10h 35m,Non Stop,Value,23105,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:21.424243,635,15,7
+489,Air India Express,IX-1072/IX-2678,Hyderabad(HYD),22:15,New Delhi(DEL),08:50,10h 35m,Non Stop,Classic,23525,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:21.725898,635,15,7
+490,Air India Express,IX-1072/IX-2678,Hyderabad(HYD),22:15,New Delhi(DEL),08:50,10h 35m,Non Stop,Flexi,25939,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:22.034090,635,20,7
+491,Air India Express,IX-1072/IX-2678,Hyderabad(HYD),22:15,New Delhi(DEL),08:50,10h 35m,Non Stop,Business,36782,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:22.341852,635,25,7
+492,Air India Express,IX-1072/IX-2843,Hyderabad(HYD),22:15,New Delhi(DEL),09:45,11h 30m,Non Stop,Value,23105,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:24.174704,690,15,7
+493,Air India Express,IX-1072/IX-2843,Hyderabad(HYD),22:15,New Delhi(DEL),09:45,11h 30m,Non Stop,Classic,23525,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:24.499736,690,15,7
+494,Air India Express,IX-1072/IX-2843,Hyderabad(HYD),22:15,New Delhi(DEL),09:45,11h 30m,Non Stop,Flexi,25939,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:24.811677,690,20,7
+495,Air India Express,IX-1072/IX-2843,Hyderabad(HYD),22:15,New Delhi(DEL),09:45,11h 30m,Non Stop,Business,36782,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:25.128635,690,25,7
+496,Air India,IX-9558/AI-1892,Hyderabad(HYD),06:05,New Delhi(DEL),12:30,6h 25m,Non Stop,Value,23489,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:26.976178,385,15,7
+497,Air India,IX-9558/AI-1892,Hyderabad(HYD),06:05,New Delhi(DEL),12:30,6h 25m,Non Stop,Classic,24594,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:27.280786,385,20,7
+498,Air India,IX-9558/AI-1892,Hyderabad(HYD),06:05,New Delhi(DEL),12:30,6h 25m,Non Stop,Flexi,26791,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:27.608267,385,25,7
+500,IndiGo,6E-7248/6E-2473,Hyderabad(HYD),18:45,New Delhi(DEL),00:05,5h 20m,Non Stop,Saver,23805,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:29.529428,320,15,7
+501,IndiGo,6E-7248/6E-2473,Hyderabad(HYD),18:45,New Delhi(DEL),00:05,5h 20m,Non Stop,Flexi,24855,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:29.847533,320,15,7
+502,IndiGo,6E-7248/6E-2473,Hyderabad(HYD),18:45,New Delhi(DEL),00:05,5h 20m,Non Stop,Super 6E,26955,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:30.162894,320,20,7
+504,IndiGo,6E-6263/6E-615,Hyderabad(HYD),10:00,New Delhi(DEL),15:10,5h 10m,Non Stop,Saver,23875,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:32.068032,310,15,7
+505,IndiGo,6E-6263/6E-615,Hyderabad(HYD),10:00,New Delhi(DEL),15:10,5h 10m,Non Stop,Flexi,25345,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:32.375352,310,15,7
+506,IndiGo,6E-6263/6E-615,Hyderabad(HYD),10:00,New Delhi(DEL),15:10,5h 10m,Non Stop,Super 6E,27025,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:32.674859,310,20,7
+508,Air India,AI-418/AI-2442,Hyderabad(HYD),11:30,New Delhi(DEL),17:20,5h 50m,Non Stop,Value,25748,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:34.581622,350,15,7
+509,Air India,AI-418/AI-2442,Hyderabad(HYD),11:30,New Delhi(DEL),17:20,5h 50m,Non Stop,Classic,26798,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:34.894579,350,20,7
+510,Air India,AI-418/AI-2442,Hyderabad(HYD),11:30,New Delhi(DEL),17:20,5h 50m,Non Stop,Flexi,28888,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:35.200493,350,25,7
+512,Air India,AI-2699/AI-2422,Hyderabad(HYD),22:20,New Delhi(DEL),03:15,4h 55m,Non Stop,Value,27386,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:37.102573,295,15,7
+513,Air India,AI-2699/AI-2422,Hyderabad(HYD),22:20,New Delhi(DEL),03:15,4h 55m,Non Stop,Classic,28440,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:37.407533,295,20,7
+514,Air India,AI-2699/AI-2422,Hyderabad(HYD),22:20,New Delhi(DEL),03:15,4h 55m,Non Stop,Flexi,30540,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:37.713302,295,25,7
+516,IndiGo,6E-5213/6E-6028,Hyderabad(HYD),08:15,New Delhi(DEL),14:10,5h 55m,Non Stop,Saver,27655,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:39.629466,355,15,7
+517,IndiGo,6E-5213/6E-6028,Hyderabad(HYD),08:15,New Delhi(DEL),14:10,5h 55m,Non Stop,Flexi,29335,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:39.943154,355,15,7
+518,IndiGo,6E-5213/6E-6028,Hyderabad(HYD),08:15,New Delhi(DEL),14:10,5h 55m,Non Stop,Super 6E,30805,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:40.259063,355,20,7
+520,IndiGo,6E-791/6E-872,Hyderabad(HYD),17:15,New Delhi(DEL),22:25,5h 10m,Non Stop,Saver,27777,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:42.175593,310,15,7
+521,IndiGo,6E-791/6E-872,Hyderabad(HYD),17:15,New Delhi(DEL),22:25,5h 10m,Non Stop,Flexi,29807,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:42.481427,310,15,7
+522,IndiGo,6E-791/6E-872,Hyderabad(HYD),17:15,New Delhi(DEL),22:25,5h 10m,Non Stop,Super 6E,31277,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:42.781108,310,20,7
+524,Air India,AI-2876/AI-2422,Hyderabad(HYD),20:35,New Delhi(DEL),03:15,6h 40m,Non Stop,Value,28242,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:44.693850,400,15,7
+525,Air India,AI-2876/AI-2422,Hyderabad(HYD),20:35,New Delhi(DEL),03:15,6h 40m,Non Stop,Classic,29322,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:45.003139,400,20,7
+526,Air India,AI-2876/AI-2422,Hyderabad(HYD),20:35,New Delhi(DEL),03:15,6h 40m,Non Stop,Flexi,31475,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:45.319645,400,25,7
+528,IndiGo,6E-924/6E-6052,Hyderabad(HYD),06:30,New Delhi(DEL),12:10,5h 40m,Non Stop,Saver,28442,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:11:47.228659,340,15,7
+529,IndiGo,6E-924/6E-6052,Hyderabad(HYD),06:30,New Delhi(DEL),12:10,5h 40m,Non Stop,Flexi,30227,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:11:47.545276,340,15,7
+530,IndiGo,6E-924/6E-6052,Hyderabad(HYD),06:30,New Delhi(DEL),12:10,5h 40m,Non Stop,Super 6E,31592,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:11:47.858985,340,20,7
+532,Air India,IX-9575/AI-2486,Hyderabad(HYD),10:50,New Delhi(DEL),16:55,6h 05m,Non Stop,Value,28930,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:49.842177,365,15,7
+533,Air India,IX-9575/AI-2486,Hyderabad(HYD),10:50,New Delhi(DEL),16:55,6h 05m,Non Stop,Classic,29980,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:50.154918,365,20,7
+534,Air India,IX-9575/AI-2486,Hyderabad(HYD),10:50,New Delhi(DEL),16:55,6h 05m,Non Stop,Flexi,32071,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:50.458120,365,25,7
+536,Air India,AI-418/AI-1851,Hyderabad(HYD),11:30,New Delhi(DEL),18:00,6h 30m,Non Stop,Value,29177,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:52.384066,390,15,7
+537,Air India,AI-418/AI-1851,Hyderabad(HYD),11:30,New Delhi(DEL),18:00,6h 30m,Non Stop,Classic,30226,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:52.695326,390,20,7
+538,Air India,AI-418/AI-1851,Hyderabad(HYD),11:30,New Delhi(DEL),18:00,6h 30m,Non Stop,Flexi,32316,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:52.999862,390,25,7
+540,Air India,AI-2876/AI-1882,Hyderabad(HYD),20:35,New Delhi(DEL),02:15,5h 40m,Non Stop,Value,31392,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:54.890985,340,15,7
+541,Air India,AI-2876/AI-1882,Hyderabad(HYD),20:35,New Delhi(DEL),02:15,5h 40m,Non Stop,Classic,32472,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:55.189260,340,20,7
+542,Air India,AI-2876/AI-1882,Hyderabad(HYD),20:35,New Delhi(DEL),02:15,5h 40m,Non Stop,Flexi,34625,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:55.472068,340,25,7
+544,Air India,AI-2626/AI-2952,Hyderabad(HYD),07:35,New Delhi(DEL),13:15,5h 40m,Non Stop,Value,31979,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:57.390971,340,15,7
+545,Air India,AI-2626/AI-2952,Hyderabad(HYD),07:35,New Delhi(DEL),13:15,5h 40m,Non Stop,Classic,33054,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:11:57.706242,340,20,7
+546,Air India,AI-2626/AI-2952,Hyderabad(HYD),07:35,New Delhi(DEL),13:15,5h 40m,Non Stop,Flexi,35198,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:11:58.008354,340,25,7
+548,Air India,AI-2626/AI-2419,Hyderabad(HYD),07:35,New Delhi(DEL),14:15,6h 40m,Non Stop,Value,31979,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:11:59.918873,400,15,7
+549,Air India,AI-2626/AI-2419,Hyderabad(HYD),07:35,New Delhi(DEL),14:15,6h 40m,Non Stop,Classic,33054,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:12:00.257313,400,20,7
+550,Air India,AI-2626/AI-2419,Hyderabad(HYD),07:35,New Delhi(DEL),14:15,6h 40m,Non Stop,Flexi,35198,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:12:00.557438,400,25,7
+552,Air India,AI-2874/AI-2960,Hyderabad(HYD),09:55,New Delhi(DEL),16:00,6h 05m,Non Stop,Value,31979,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:12:02.440733,365,15,7
+553,Air India,AI-2874/AI-2960,Hyderabad(HYD),09:55,New Delhi(DEL),16:00,6h 05m,Non Stop,Classic,33054,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:12:02.760832,365,20,7
+554,Air India,AI-2874/AI-2960,Hyderabad(HYD),09:55,New Delhi(DEL),16:00,6h 05m,Non Stop,Flexi,35198,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:12:03.075994,365,25,7
+556,IndiGo,6E-785/6E-651,Hyderabad(HYD),19:15,New Delhi(DEL),00:30,5h 15m,Non Stop,Saver,33506,Yes,Yes,"Standard: Chargeable
+XL seats: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:12:04.980052,315,15,7
+557,IndiGo,6E-785/6E-651,Hyderabad(HYD),19:15,New Delhi(DEL),00:30,5h 15m,Non Stop,Flexi,36002,Yes,Yes,"Standard: FREE
+XL seats: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:05.285661,315,15,7
+558,IndiGo,6E-785/6E-651,Hyderabad(HYD),19:15,New Delhi(DEL),00:30,5h 15m,Non Stop,Super 6E,37472,Yes,Yes,"Standard: FREE
+XL seats: FREE",20 Kg,7 Kgs,Complimentary,2025-11-25 14:12:05.585965,315,20,7
+560,Air India,AI-418/AI-2944,Hyderabad(HYD),11:30,New Delhi(DEL),16:40,5h 10m,Non Stop,Value,33588,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",15 Kgs,7 Kg,Complimentary,2025-11-25 14:12:07.484860,310,15,7
+561,Air India,AI-418/AI-2944,Hyderabad(HYD),11:30,New Delhi(DEL),16:40,5h 10m,Non Stop,Classic,34637,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",20 Kgs,7 Kg,Complimentary,2025-11-25 14:12:07.788897,310,20,7
+562,Air India,AI-418/AI-2944,Hyderabad(HYD),11:30,New Delhi(DEL),16:40,5h 10m,Non Stop,Flexi,36728,Yes,Yes,"Standard: Limited Free
+Preferred: Chargeable",25 Kgs,7 Kg,Complimentary,2025-11-25 14:12:08.083130,310,25,7
+564,Air India Express,IX-2934/IX-2951,Hyderabad(HYD),06:20,Ghaziabad(HDO),13:55,7h 35m,Non Stop,Value,13198,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:12:10.142064,455,15,7
+565,Air India Express,IX-2934/IX-2951,Hyderabad(HYD),06:20,Ghaziabad(HDO),13:55,7h 35m,Non Stop,Classic,13618,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:10.454517,455,15,7
+566,Air India Express,IX-2934/IX-2951,Hyderabad(HYD),06:20,Ghaziabad(HDO),13:55,7h 35m,Non Stop,Flexi,16032,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:10.759483,455,20,7
+568,Air India Express,IX-2019/IX-2951,Hyderabad(HYD),08:30,Ghaziabad(HDO),13:55,5h 25m,Non Stop,Value,14487,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:12:12.659333,325,15,7
+569,Air India Express,IX-2019/IX-2951,Hyderabad(HYD),08:30,Ghaziabad(HDO),13:55,5h 25m,Non Stop,Classic,14907,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:12.974430,325,15,7
+570,Air India Express,IX-2019/IX-2951,Hyderabad(HYD),08:30,Ghaziabad(HDO),13:55,5h 25m,Non Stop,Flexi,17323,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:13.286765,325,20,7
+572,Air India Express,IX-1072/IX-1970,Hyderabad(HYD),22:15,Ghaziabad(HDO),08:15,10h 00m,Non Stop,Value,23309,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Chargeable,2025-11-25 14:12:15.224330,600,15,7
+573,Air India Express,IX-1072/IX-1970,Hyderabad(HYD),22:15,Ghaziabad(HDO),08:15,10h 00m,Non Stop,Classic,23729,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",15 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:15.555561,600,15,7
+574,Air India Express,IX-1072/IX-1970,Hyderabad(HYD),22:15,Ghaziabad(HDO),08:15,10h 00m,Non Stop,Flexi,26145,Yes,Yes,"Standard: Chargeable
+Prime: Chargeable",20 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:15.867813,600,20,7
+575,Air India Express,IX-1072/IX-1970,Hyderabad(HYD),22:15,Ghaziabad(HDO),08:15,10h 00m,Non Stop,Business,46959,Yes,Yes,FREE,25 Kgs,7 Kgs,Complimentary,2025-11-25 14:12:16.156517,600,25,7
